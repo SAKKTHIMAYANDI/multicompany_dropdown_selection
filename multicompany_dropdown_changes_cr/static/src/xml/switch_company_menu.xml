@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-inherit="web.SwitchCompanyMenu.Items"
+       t-inherit-mode="extension">
+
+        <!-- Search box -->
+        <xpath expr="//input[@t-ref='inputRef']" position="attributes">
+            <attribute name="placeholder">Search Company...</attribute>
+        </xpath>
+
+        <!-- Select all checkbox: tri-state (checked / mixed / empty) -->
+        <xpath expr="//div[@role='menuitemcheckbox']" position="attributes">
+            <attribute name="t-att-aria-checked">selectAllAriaChecked</attribute>
+            <attribute name="t-att-aria-label">selectAllLabel</attribute>
+            <attribute name="t-att-title">selectAllLabel</attribute>
+        </xpath>
+
+        <!-- Summary line: selected counter + text Select all / Deselect all -->
+        <xpath expr="//div[@role='search']/parent::div" position="after">
+            <div t-if="state.showFilter"
+                 class="o_switch_company_summary d-flex align-items-center justify-content-between px-3 mb-1">
+                <span class="text-muted">
+                    <t t-out="selectedCompaniesCount"/> of <t t-out="totalCompaniesCount"/> selected
+                </span>
+                <button type="button"
+                        class="btn btn-link p-0 border-0 o-navigable"
+                        t-att-disabled="!selectableCompanies.length"
+                        t-on-click="() => this.selectAll()">
+                    <t t-out="selectAllLabel"/>
+                </button>
+            </div>
+        </xpath>
+
+        <!-- Empty state when the search matches nothing -->
+        <xpath expr="//div[hasclass('o_switch_company_menu_items')]" position="after">
+            <div t-if="!visibleCompanies.length"
+                 class="o_switch_company_empty text-center text-muted px-3 py-3">
+                <i class="fa fa-search me-1" role="img" aria-label="No result"/>
+                No company found
+            </div>
+        </xpath>
+
+        <!-- Cannot confirm with nothing selected -->
+        <xpath expr="//button[hasclass('btn-primary')]" position="attributes">
+            <attribute name="t-att-disabled">companySelector.selectedCompaniesIds.length === 0</attribute>
+        </xpath>
+    </t>
+
+</templates>

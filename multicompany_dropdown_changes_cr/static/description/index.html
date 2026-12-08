@@ -1,0 +1,291 @@
+<section class="oe_container">
+    <div class="oe_row oe_spaced text-center">
+        <h2 class="oe_slogan">
+            Company Switcher Search
+        </h2>
+
+        <h3 class="oe_slogan">
+            Search, Sort and Select All Companies in the Odoo Company Switcher
+        </h3>
+
+        <div class="oe_demo oe_picture">
+            <img src="banner.jpeg"
+                 alt="Company Switcher Search - USA Software Technologies"
+                 style="max-width: 58%; height: auto;"/>
+        </div>
+
+        <p class="oe_mt32">
+            Company Switcher Search is an Odoo module developed by
+            USA Software Technologies. It improves the company menu in the
+            top bar for users who work with many companies: find a company by
+            name, see the list in alphabetical order and switch every company
+            on or off with one click.
+        </p>
+    </div>
+</section>
+
+
+<!-- MODULE FEATURES -->
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Key Features</h2>
+
+        <div class="oe_span12">
+            <ul>
+                <li>
+                    <strong>Always-Visible Search:</strong>
+                    The search field is shown in the company switcher even when
+                    you only have a few companies. Matching ignores case and spaces.
+                </li>
+
+                <li>
+                    <strong>Alphabetical Sorting:</strong>
+                    Parent and child companies are sorted by name at every level,
+                    in natural order ("Branch 2" before "Branch 10").
+                </li>
+
+                <li>
+                    <strong>Parent and Child Hierarchy:</strong>
+                    Child companies stay indented under their parent company.
+                </li>
+
+                <li>
+                    <strong>Select All / Deselect All:</strong>
+                    A checkbox next to the search field, and a text link under it,
+                    selects or clears every listed company. While a search is
+                    active it only acts on the companies shown in the list.
+                </li>
+
+                <li>
+                    <strong>Selection Counter:</strong>
+                    A line such as "2 of 6 selected" shows what you are about to confirm.
+                </li>
+
+                <li>
+                    <strong>Empty Search Message:</strong>
+                    "No company found" is displayed when nothing matches your search.
+                </li>
+
+                <li>
+                    <strong>Safe Selection:</strong>
+                    Companies you are not allowed to access are never selected, and
+                    Confirm is disabled until at least one company is selected.
+                </li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+
+<!-- HOW IT WORKS -->
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">How Does It Work?</h2>
+
+        <div class="oe_span12">
+            <ol>
+                <li>
+                    Click the company name in the top bar to open the company switcher.
+                </li>
+
+                <li>
+                    Type part of a company name in the search field to filter the list.
+                </li>
+
+                <li>
+                    Tick the companies you want to work with, or use the
+                    "Select all" checkbox or link to tick every listed company.
+                </li>
+
+                <li>
+                    Click "Select all" again (it becomes "Deselect all") to clear them.
+                </li>
+
+                <li>
+                    Click "Confirm" to apply the selection, or "Reset" to go back
+                    to the companies that are currently active.
+                </li>
+
+                <li>
+                    Click the name of a company to switch to it directly.
+                </li>
+            </ol>
+        </div>
+    </div>
+</section>
+
+
+<!-- SCREENSHOTS -->
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced text-center">
+        <h2 class="oe_slogan">See It in Action</h2>
+
+        <h3 class="oe_slogan">
+            Search, Then Select All With One Click
+        </h3>
+
+        <div class="oe_demo oe_picture oe_screenshot oe_mt32">
+            <img src="1.png"
+                 alt="Company switcher with search field and one company selected"/>
+        </div>
+
+        <p class="oe_mt16">
+            One company selected: the checkbox shows the partial state.
+        </p>
+
+        <div class="oe_demo oe_picture oe_screenshot oe_mt32">
+            <img src="2.png"
+                 alt="Company switcher with all companies selected and Confirm and Reset buttons"/>
+        </div>
+
+        <p class="oe_mt16">
+            After "Select all": every company is ticked and the Confirm and
+            Reset buttons appear.
+        </p>
+    </div>
+</section>
+
+
+<!-- IMPORTANT INFORMATION -->
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Important Information</h2>
+
+        <div class="oe_span12">
+            <p>
+                This module only changes how the company menu looks and behaves.
+            </p>
+
+            <ul>
+                <li>
+                    It does not change access rights. Users can only select the
+                    companies they are already allowed to use.
+                </li>
+
+                <li>
+                    The search matches the company name only.
+                </li>
+
+                <li>
+                    Select all and Deselect all act on the companies currently
+                    listed, so after a search they do not touch hidden companies.
+                </li>
+
+                <li>
+                    The module extends the standard Odoo company switcher
+                    (JavaScript and template). Test the company menu again after
+                    upgrading Odoo.
+                </li>
+
+                <li>
+                    Test the module in a staging database with several companies
+                    before production use.
+                </li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+
+<!-- REQUIREMENTS -->
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Technical Information</h2>
+
+        <table class="table table-bordered">
+            <tbody>
+                <tr>
+                    <td><strong>Module Name</strong></td>
+                    <td>Company Switcher Search</td>
+                </tr>
+
+                <tr>
+                    <td><strong>Technical Name</strong></td>
+                    <td>multicompany_dropdown_changes_cr</td>
+                </tr>
+
+                <tr>
+                    <td><strong>Odoo Version</strong></td>
+                    <td>19.0</td>
+                </tr>
+
+                <tr>
+                    <td><strong>Category</strong></td>
+                    <td>Productivity</td>
+                </tr>
+
+                <tr>
+                    <td><strong>Dependencies</strong></td>
+                    <td>web</td>
+                </tr>
+
+                <tr>
+                    <td><strong>License</strong></td>
+                    <td>OPL-1</td>
+                </tr>
+
+                <tr>
+                    <td><strong>Publisher</strong></td>
+                    <td>USA Software Technologies</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+
+<!-- INSTALLATION -->
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Installation Instructions</h2>
+
+        <ol>
+            <li>Download the module package.</li>
+            <li>Extract the module into your custom addons directory.</li>
+            <li>Restart the Odoo server.</li>
+            <li>Update the Apps list.</li>
+            <li>Search for Company Switcher Search.</li>
+            <li>Install the module.</li>
+            <li>Open the company menu and test it in a staging database.</li>
+        </ol>
+    </div>
+</section>
+
+
+<!-- COMPANY INFORMATION -->
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced text-center">
+        <h2 class="oe_slogan">Developed By</h2>
+
+        <h3 class="oe_slogan">
+            USA Software Technologies
+        </h3>
+
+        <p>
+            We provide software development, ERP solutions,
+            Odoo customization, implementation and technical support.
+        </p>
+
+        <p>
+            <strong>Website:</strong>
+            <a href="https://usa-software-technologies.odoo.com/"
+               target="_blank">
+                USA Software Technologies
+            </a>
+        </p>
+
+        <p>
+            <strong>Support Email:</strong>
+            <a href="mailto:usasoftwaretechnologies@gmail.com">
+                usasoftwaretechnologies@gmail.com
+            </a>
+        </p>
+    </div>
+</section>

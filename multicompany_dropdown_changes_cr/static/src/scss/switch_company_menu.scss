@@ -1,0 +1,26 @@
+.o_switch_company_menu_dropdown {
+    min-width: 22rem;
+
+    .o_switch_company_summary {
+        min-height: 1.75rem;
+        font-size: 0.8125rem;
+
+        .btn-link {
+            font-size: inherit;
+            text-decoration: none;
+
+            &:hover:not(:disabled),
+            &.focus {
+                text-decoration: underline;
+            }
+        }
+    }
+
+    .o_switch_company_empty {
+        font-size: 0.875rem;
+    }
+
+    .o_switch_company_menu_items {
+        scrollbar-width: thin;
+    }
+}
