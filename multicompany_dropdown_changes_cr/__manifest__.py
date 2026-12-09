@@ -18,6 +18,8 @@
     "images": [
         "static/description/banner.jpeg"
     ],
+    "price": 15.0,
+    "currency": "EUR",
     "license": "OPL-1",
     "installable": True,
     "application": False,
