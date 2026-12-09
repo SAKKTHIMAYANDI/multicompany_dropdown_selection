@@ -15,6 +15,7 @@
             "multicompany_dropdown_selection/static/src/xml/switch_company_menu.xml"
         ]
     },
+    "icon": "/multicompany_dropdown_selection/static/description/icon.png",
     "images": [
         "static/description/banner.jpeg"
     ],
