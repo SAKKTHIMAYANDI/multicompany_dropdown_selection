@@ -10,9 +10,9 @@
     "data": [],
     "assets": {
         "web.assets_backend": [
-            "multicompany_dropdown_changes_cr/static/src/scss/switch_company_menu.scss",
-            "multicompany_dropdown_changes_cr/static/src/js/switch_company_menu.js",
-            "multicompany_dropdown_changes_cr/static/src/xml/switch_company_menu.xml"
+            "multicompany_dropdown_selection/static/src/scss/switch_company_menu.scss",
+            "multicompany_dropdown_selection/static/src/js/switch_company_menu.js",
+            "multicompany_dropdown_selection/static/src/xml/switch_company_menu.xml"
         ]
     },
     "images": [
